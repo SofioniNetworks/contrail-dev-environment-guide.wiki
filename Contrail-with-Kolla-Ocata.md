@@ -62,7 +62,7 @@ Execute following command to connect to a container titled **contrail-developer-
 ```
 ### 6. Run scons, UT, make RPMS or make containers
 
-Execute following commands to the attached containers.<br>
+Execute following commands to the attached container.<br>
 ```
 # cd /root/contrail-dev-env
 # make sync
@@ -175,4 +175,4 @@ ansible-playbook -i inventory/ -e orchestrator=openstack playbooks/install_contr
 ```
 **Possible Issues**<br>
 You may face undergiven problems up till now.<br>
-**Issue #1:** APIError: 500 Server Error: Internal Server Error (\"{\"message\":\"Get https://<IP>:<Port>/v1/_ping: dial tcp <IP>:<Port>: getsockopt: connection refused\"}<br>
+**Issue #1:** APIError: 500 Server Error: Internal Server Error (\"{\"message\":\"Get https://\<IP\>:\<Port\>/v1/_ping: dial tcp \<IP\>:\<Port\>: getsockopt: connection refused\"}<br>
